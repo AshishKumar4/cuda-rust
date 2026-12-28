@@ -48,7 +48,7 @@ const DEFAULT_TOOLKIT_DIRS: &[&str] = &[
     "/usr/local/cuda-13",
     "/usr/local/cuda",
 ];
-const MIN_CUDA_VERSION: u32 = 13000;
+const MIN_CUDA_VERSION: u32 = 12080;
 
 fn main() {
     println!("cargo::rustc-check-cfg=cfg(cuda_has_multicast)");
